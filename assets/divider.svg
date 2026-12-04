@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="1200" height="36" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9a24a" stop-opacity="0"/><stop offset=".2" stop-color="#c9a24a"/><stop offset=".5" stop-color="#f6e2a4"/><stop offset=".8" stop-color="#c9a24a"/><stop offset="1" stop-color="#c9a24a" stop-opacity="0"/></linearGradient>
+    <style>.h{stroke-dasharray:60 1400;animation:m 4s linear infinite}@keyframes m{from{stroke-dashoffset:1460}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.h{animation:none;opacity:0}}</style>
+  </defs>
+  <path d="M40 18 C300 6 420 30 600 18 S900 6 1160 18" fill="none" stroke="url(#g)" stroke-width="2"/>
+  <path d="M40 22 C300 10 420 34 600 22 S900 10 1160 22" fill="none" stroke="#d7262e" stroke-width="1" opacity=".55"/>
+  <path class="h" d="M40 18 C300 6 420 30 600 18 S900 6 1160 18" fill="none" stroke="#fffbe8" stroke-width="2.5"/>
+  <rect x="589" y="7" width="22" height="22" rx="3" transform="rotate(45 600 18)" fill="#0b2a6b" stroke="#c9a24a" stroke-width="1.6"/>
+  <rect x="595" y="13" width="10" height="10" rx="1.5" transform="rotate(45 600 18)" fill="#d7262e"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="Curiosity starts the journey. Consistency builds the engineer.">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f6a22"/><stop offset=".4" stop-color="#f6e2a4"/><stop offset=".7" stop-color="#c9a24a"/><stop offset="1" stop-color="#e9c972"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1446a0"/><stop offset="1" stop-color="#2a6fdb"/></linearGradient>
+    <style>.sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}
+    .rib{stroke-dasharray:120 1600;animation:m 5s linear infinite}@keyframes m{from{stroke-dashoffset:1720}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.rib{animation:none;opacity:0}}</style>
+  </defs>
+  <path d="M0 96C200 70 340 128 520 112S860 58 1040 86 1160 108 1200 100V170H0Z" fill="url(#r)" opacity=".6"/>
+  <path d="M0 116C210 92 350 150 540 132S880 80 1060 108 1170 128 1200 120V170H0Z" fill="#071c4d"/>
+  <path d="M0 102C200 76 340 134 520 118S860 64 1040 92 1160 114 1200 106" fill="none" stroke="url(#g)" stroke-width="3"/>
+  <path d="M0 110C200 84 340 142 520 126S860 72 1040 100 1160 122 1200 114" fill="none" stroke="#d7262e" stroke-width="1.4"/>
+  <path class="rib" d="M0 102C200 76 340 134 520 118S860 64 1040 92 1160 114 1200 106" fill="none" stroke="#fffbe8" stroke-width="3"/>
+  <text x="600" y="40" text-anchor="middle" class="serif" font-size="22" font-style="italic" fill="#c9a24a">Curiosity starts the journey. Consistency builds the engineer.</text>
+  <text x="600" y="152" text-anchor="middle" class="sans" font-size="12" font-weight="700" letter-spacing="4" fill="#f1d58a">BUILDING DELIBERATELY  ·  LEARNING CONTINUOUSLY</text>
+</svg>

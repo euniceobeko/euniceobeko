@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-labelledby="t d">
+  <title id="t">My road to AI Engineering</title>
+  <desc id="d">Python, Go backends and AWS cloud done; building APIs now; next LLM APIs, then RAG and AI apps; goal AI Engineer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050f2b"/><stop offset="1" stop-color="#0b2a6b"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f6a22"/><stop offset=".4" stop-color="#f6e2a4"/><stop offset=".7" stop-color="#c9a24a"/><stop offset="1" stop-color="#e9c972"/></linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#7fb0ff" opacity=".35"/></pattern>
+    <clipPath id="c"><rect width="1200" height="330" rx="20"/></clipPath>
+    <style>
+      .sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .serif{font-family:Georgia,'Times New Roman',serif}
+      .pulse{animation:p 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+      @keyframes p{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+      .dash{stroke-dasharray:8 10;animation:d 1.4s linear infinite}
+      @keyframes d{to{stroke-dashoffset:-18}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="330" fill="url(#bg)"/>
+    <rect width="1200" height="330" fill="url(#dots)"/>
+    <text x="60" y="62" class="sans" font-size="13" font-weight="700" letter-spacing="5" fill="#f1d58a">ROADMAP</text>
+    <text x="60" y="100" class="serif" font-size="34" font-weight="700" fill="#fff">The road to AI Engineering</text>
+    <g class="sans" font-size="13" font-weight="700" letter-spacing="1.5">
+      <circle cx="840" cy="62" r="7" fill="url(#g)"/><text x="854" y="67" fill="#dbe6fb">DONE</text>
+      <circle cx="930" cy="62" r="7" fill="#d7262e"/><text x="944" y="67" fill="#dbe6fb">NOW</text>
+      <circle cx="1012" cy="62" r="6" fill="none" stroke="#7fb0ff" stroke-width="2"/><text x="1026" y="67" fill="#dbe6fb">NEXT</text>
+    </g>
+
+    <!-- track -->
+    <path d="M90 200 H1110" stroke="#1d3a7a" stroke-width="6" stroke-linecap="round"/>
+    <path d="M90 200 H520" stroke="url(#g)" stroke-width="6" stroke-linecap="round"/>
+    <path class="dash" d="M520 200 H1110" stroke="#7fb0ff" stroke-width="3" fill="none" opacity=".7"/>
+    <circle r="7" fill="#fffbe8"><animateMotion dur="4s" repeatCount="indefinite" path="M90 200 H520"/><animate attributeName="opacity" values="0;1;1;0" dur="4s" repeatCount="indefinite"/></circle>
+
+    <!-- milestones -->
+    <g class="sans" text-anchor="middle">
+      <g><circle cx="90" cy="200" r="16" fill="url(#g)"/><path d="M83 200l5 5 9-10" stroke="#0b2a6b" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <text x="90" y="248" font-size="16" font-weight="700" fill="#fff">Python</text><text x="90" y="270" font-size="13" fill="#9fb4de">Django · Flask</text></g>
+      <g><circle cx="300" cy="200" r="16" fill="url(#g)"/><path d="M293 200l5 5 9-10" stroke="#0b2a6b" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <text x="300" y="248" font-size="16" font-weight="700" fill="#fff">Go backends</text><text x="300" y="270" font-size="13" fill="#9fb4de">HTTP · testing</text></g>
+      <g><circle cx="520" cy="200" r="16" fill="url(#g)"/><path d="M513 200l5 5 9-10" stroke="#0b2a6b" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <text x="520" y="248" font-size="16" font-weight="700" fill="#fff">Cloud</text><text x="520" y="270" font-size="13" fill="#9fb4de">AWS certified</text></g>
+      <g><circle class="pulse" cx="710" cy="200" r="14" fill="#d7262e"/><circle cx="710" cy="200" r="14" fill="#d7262e" stroke="#fff" stroke-width="3"/>
+        <text x="710" y="248" font-size="16" font-weight="700" fill="#fff">APIs</text><text x="710" y="270" font-size="13" fill="#9fb4de">FastAPI · REST</text></g>
+      <g><circle cx="880" cy="200" r="13" fill="#0b2a6b" stroke="#7fb0ff" stroke-width="3"/>
+        <text x="880" y="248" font-size="16" font-weight="700" fill="#fff">LLM APIs</text><text x="880" y="270" font-size="13" fill="#9fb4de">prompting · tools</text></g>
+      <g><circle cx="1040" cy="200" r="13" fill="#0b2a6b" stroke="#7fb0ff" stroke-width="3"/>
+        <text x="1040" y="248" font-size="16" font-weight="700" fill="#fff">AI apps</text><text x="1040" y="270" font-size="13" fill="#9fb4de">RAG · agents</text></g>
+      <g transform="translate(1110 200)"><rect x="-13" y="-13" width="26" height="26" rx="4" transform="rotate(45)" fill="url(#g)"/></g>
+      <text x="1110" y="164" font-size="12" font-weight="700" letter-spacing="2" fill="#f1d58a">GOAL</text>
+    </g>
+  </g>
+</svg>

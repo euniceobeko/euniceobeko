@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
+  <title id="t">Eunice Obeko — Software Engineer · Python · Cloud &amp; DevOps</title>
+  <desc id="d">Animated banner: Eunice Obeko, Software Engineer, building backends in Python and Go, deploying on AWS, on the road to AI engineering.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050f2b"/><stop offset=".55" stop-color="#0b2a6b"/><stop offset="1" stop-color="#1446a0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b8862f"/><stop offset=".3" stop-color="#f6e2a4"/><stop offset=".45" stop-color="#fffbe8"/><stop offset=".6" stop-color="#c9a24a"/><stop offset="1" stop-color="#e9c972"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="goldS" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8f6a22"/><stop offset=".4" stop-color="#f6e2a4"/><stop offset=".7" stop-color="#c9a24a"/><stop offset="1" stop-color="#e9c972"/>
+    </linearGradient>
+    <linearGradient id="royal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2a6fdb"/><stop offset="1" stop-color="#1446a0"/></linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#7fb0ff"/></pattern>
+    <radialGradient id="fade" cx="1" cy="0" r="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".7" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="dm"><rect width="1200" height="400" fill="url(#fade)"/></mask>
+    <clipPath id="card"><rect width="1200" height="400" rx="22"/></clipPath>
+    <style>
+      .sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .serif{font-family:Georgia,'Times New Roman',serif}
+      .mono{font-family:Consolas,'SFMono-Regular',Menlo,'Courier New',monospace}
+      .float{animation:float 7s ease-in-out infinite}
+      .float2{animation:float 9s ease-in-out infinite reverse}
+      @keyframes float{50%{transform:translateY(-10px)}}
+      .ph{opacity:0;animation:type 12s infinite}
+      .ph2{animation-delay:4s}.ph3{animation-delay:8s}
+      @keyframes type{0%{opacity:1;clip-path:inset(0 100% 0 0)}9%{clip-path:inset(0 0 0 0)}30%{opacity:1;clip-path:inset(0 0 0 0)}33.3%,100%{opacity:0}}
+      .caret{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .ln{opacity:0;animation:ln 14s infinite}
+      .l2{animation-delay:.8s}.l3{animation-delay:1.6s}.l4{animation-delay:2.4s}.l5{animation-delay:3.2s}.l6{animation-delay:4s}.l7{animation-delay:4.8s}.l8{animation-delay:5.6s}
+      @keyframes ln{0%{opacity:0;transform:translateY(6px)}4%,88%{opacity:1;transform:none}96%,100%{opacity:0}}
+      .bar{animation:bar 14s infinite;transform-origin:0 0}
+      @keyframes bar{0%,40%{transform:scaleX(0)}60%,88%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}
+      .tw{animation:tw 3s ease-in-out infinite}
+      @keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+      .rib{stroke-dasharray:120 1600;animation:rib 5s linear infinite}
+      @keyframes rib{from{stroke-dashoffset:1720}to{stroke-dashoffset:0}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}.ph{opacity:0}.ph1,.ln{opacity:1}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <rect width="1200" height="400" fill="url(#dots)" mask="url(#dm)" opacity=".7"/>
+
+    <!-- waves -->
+    <path d="M0 330C170 300 300 372 470 350S820 280 1000 318 1150 352 1200 340V400H0Z" fill="url(#royal)" opacity=".55"/>
+    <path d="M0 354C190 330 320 392 500 372S840 310 1020 344 1160 372 1200 362V400H0Z" fill="#050f2b" opacity=".85"/>
+    <path d="M0 336C170 306 300 378 470 356S820 286 1000 324 1150 358 1200 346" fill="none" stroke="url(#goldS)" stroke-width="3.5"/>
+    <path d="M0 326C170 296 300 368 470 346S820 276 1000 314 1150 348 1200 336" fill="none" stroke="#fff" stroke-width="1.4" opacity=".65"/>
+    <path d="M0 344C170 314 300 386 470 364S820 294 1000 332 1150 366 1200 354" fill="none" stroke="#d7262e" stroke-width="1.6"/>
+    <path class="rib" d="M0 336C170 306 300 378 470 356S820 286 1000 324 1150 358 1200 346" fill="none" stroke="#fffbe8" stroke-width="3.5"/>
+
+    <!-- diamonds -->
+    <g class="float" transform="translate(640 34)">
+      <rect x="30" y="0" width="34" height="34" rx="4" transform="rotate(45 47 17)" fill="#0b2a6b" stroke="#2a6fdb" stroke-width="1.5"/>
+      <rect x="10" y="12" width="34" height="34" rx="4" transform="rotate(45 27 29)" fill="none" stroke="#c9a24a" stroke-width="1.6"/>
+      <rect x="62" y="34" width="10" height="10" rx="2" transform="rotate(45 67 39)" fill="#d7262e"/>
+    </g>
+    <g class="float2" transform="translate(40 26)">
+      <rect x="0" y="0" width="12" height="12" rx="2" transform="rotate(45 6 6)" fill="none" stroke="#c9a24a" stroke-width="1.4"/>
+    </g>
+    <g fill="#f6e2a4">
+      <path class="tw" d="M600 280l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+      <path class="tw" style="animation-delay:-1s" d="M1150 40l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+      <path class="tw" style="animation-delay:-2s" d="M710 140l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5z"/>
+    </g>
+
+    <!-- left text -->
+    <text x="64" y="96" class="sans" font-size="14" font-weight="700" letter-spacing="5" fill="#f1d58a">HELLO, I'M</text>
+    <text x="60" y="168" class="serif" font-size="68" font-weight="700" fill="url(#gold)">Eunice Obeko</text>
+    <rect x="64" y="190" width="64" height="3" rx="1.5" fill="#d7262e"/>
+    <rect x="132" y="190" width="28" height="3" rx="1.5" fill="#c9a24a"/>
+    <text x="64" y="226" class="sans" font-size="15" font-weight="700" letter-spacing="3.2" fill="#dbe6fb">SOFTWARE ENGINEER  ·  PYTHON  ·  CLOUD &amp; DEVOPS</text>
+
+    <g class="mono" font-size="19" fill="#ffffff">
+      <text x="64" y="272" fill="#f1d58a">&gt;</text>
+      <text x="86" y="272" class="ph ph1">Building backends in Python &amp; Go.</text>
+      <text x="86" y="272" class="ph ph2">Deploying to the cloud on AWS.</text>
+      <text x="86" y="272" class="ph ph3">On the road to AI Engineering.</text>
+    </g>
+
+    <!-- terminal -->
+    <g transform="translate(756 64)">
+      <rect width="384" height="236" rx="14" fill="#040b22" fill-opacity=".88" stroke="#c9a24a" stroke-opacity=".55"/>
+      <rect width="384" height="34" rx="14" fill="#0b2a6b"/>
+      <rect y="20" width="384" height="14" fill="#0b2a6b"/>
+      <circle cx="20" cy="17" r="5.5" fill="#d7262e"/><circle cx="38" cy="17" r="5.5" fill="#e9c972"/><circle cx="56" cy="17" r="5.5" fill="#2a6fdb"/>
+      <text x="192" y="22" text-anchor="middle" class="mono" font-size="12" fill="#9fb4de">eunice@github: ~</text>
+      <g class="mono" font-size="14.5">
+        <text x="18" y="64" class="ln l1"><tspan fill="#f1d58a">$</tspan><tspan fill="#ffffff"> whoami</tspan></text>
+        <text x="18" y="86" class="ln l2" fill="#9fd0ff">eunice.obeko · software engineer</text>
+        <text x="18" y="114" class="ln l3"><tspan fill="#f1d58a">$</tspan><tspan fill="#ffffff"> cat stack.txt</tspan></text>
+        <text x="18" y="136" class="ln l4" fill="#9fd0ff">python · go · django · aws · linux</text>
+        <text x="18" y="164" class="ln l5"><tspan fill="#f1d58a">$</tspan><tspan fill="#ffffff"> ./next_level.sh</tspan></text>
+        <text x="18" y="186" class="ln l6" fill="#9fd0ff">loading: AI_ENGINEERING</text>
+        <g class="ln l7">
+          <rect x="18" y="200" width="250" height="10" rx="5" fill="#13244f"/>
+          <rect class="bar" x="18" y="200" width="160" height="10" rx="5" fill="url(#goldS)"/>
+          <text x="282" y="210" fill="#f1d58a" font-size="13">in progress</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
