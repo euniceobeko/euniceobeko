@@ -1,29 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="Vortexa Luxury">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071c4d"/><stop offset="1" stop-color="#0d3380"/></linearGradient>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f6a22"/><stop offset=".45" stop-color="#f6e2a4"/><stop offset="1" stop-color="#c9a24a"/></linearGradient>
-    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#7fb0ff" opacity=".35"/></pattern>
-    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
-    <mask id="m"><rect width="600" height="300" fill="url(#fade)"/></mask>
-    <clipPath id="c"><rect x="2" y="2" width="596" height="296" rx="16"/></clipPath>
-    <style>
-      .sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}
-      .sh{animation:sh 6s ease-in-out infinite}@keyframes sh{0%{transform:translateX(-200px)}40%,100%{transform:translateX(820px)}}
-      .d{animation:f 6s ease-in-out infinite}@keyframes f{50%{transform:translateY(-6px)}}
-      @media (prefers-reduced-motion:reduce){*{animation:none!important}}
-    </style>
-  </defs>
-  <g clip-path="url(#c)">
-    <rect width="600" height="300" fill="url(#bg)"/>
-    <rect width="600" height="300" fill="url(#dots)" mask="url(#m)"/>
-    <rect width="600" height="6" fill="url(#g)"/>
-    <g class="d" transform="translate(520 34)"><rect x="8" y="0" width="26" height="26" rx="3" transform="rotate(45 21 13)" fill="none" stroke="#c9a24a" stroke-width="1.6"/><rect x="0" y="16" width="14" height="14" rx="2" transform="rotate(45 7 23)" fill="#c9a24a"/></g>
-    <rect class="sh" x="0" y="0" width="70" height="300" fill="#ffffff" opacity=".05" transform="skewX(-18)"/>
-    <text x="34" y="52" class="sans" font-size="12.5" font-weight="700" letter-spacing="3" fill="#f1d58a">E-COMMERCE · WEB</text>
-    <text x="34" y="94" class="serif" font-size="30" font-weight="700" fill="#ffffff">Vortexa Luxury</text>
-    <g class="sans" font-size="16" fill="#c9d7f2"><text x="34" y="134">Luxury e-commerce storefront focused on a</text><text x="34" y="160">premium product experience, layout and</text><text x="34" y="186">responsive design.</text></g>
-    <g class="sans" font-size="12.5" font-weight="700"><rect x="34" y="244" width="56" height="30" rx="15" fill="#ffffff14" stroke="#7fb0ff66"/><text x="62.0" y="264" text-anchor="middle" fill="#ffffff">HTML</text><rect x="98" y="244" width="48" height="30" rx="15" fill="#ffffff14" stroke="#7fb0ff66"/><text x="122.0" y="264" text-anchor="middle" fill="#ffffff">CSS</text><rect x="154" y="244" width="102" height="30" rx="15" fill="#ffffff14" stroke="#7fb0ff66"/><text x="205.0" y="264" text-anchor="middle" fill="#ffffff">JavaScript</text><rect x="264" y="244" width="41" height="30" rx="15" fill="#ffffff14" stroke="#7fb0ff66"/><text x="284.5" y="264" text-anchor="middle" fill="#ffffff">UX</text></g>
-    <text x="566" y="276" text-anchor="end" class="sans" font-size="13" font-weight="700" fill="#f1d58a">View →</text>
-  </g>
-  <rect x="2" y="2" width="596" height="296" rx="16" fill="none" stroke="#c9a24a" stroke-opacity=".45" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 320" width="600" height="320" role="img" aria-label="Vortexa Luxury">
+<defs><linearGradient id="nv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071c4d"/><stop offset="1" stop-color="#0b2a6b"/></linearGradient>
+<linearGradient id="ry" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1446a0"/><stop offset="1" stop-color="#2a6fdb"/></linearGradient>
+<linearGradient id="gd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f6a22"/><stop offset=".35" stop-color="#f6e2a4"/><stop offset=".6" stop-color="#c9a24a"/><stop offset="1" stop-color="#e9c972"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3f6fc"/></linearGradient>
+<pattern id="dt" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#1446a0"/></pattern><clipPath id="card"><rect width="600" height="320" rx="24"/></clipPath>
+<style>.serif{font-family:Georgia,'Times New Roman',serif}.sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:Consolas,'SFMono-Regular',Menlo,'Courier New',monospace}.rib{stroke-dasharray:140 1800;animation:rib 12s linear infinite}@keyframes rib{from{stroke-dashoffset:1940}to{stroke-dashoffset:0}}.fl{animation:fl 10s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-8px)}}.tw{animation:tw 5s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
+<g clip-path="url(#card)"><rect width="600" height="320" fill="url(#paper)"/>
+<rect width="600" height="84" fill="url(#nv)"/>
+<path d="M0 84C120 70 220 96 330 86S520 66 600 76V84Z" fill="#fff" opacity=".0"/>
+<path d="M0 78C140 64 240 94 360 82S520 62 600 72" stroke="url(#gd)" stroke-width="3" fill="none"/>
+<path d="M0 84C140 70 240 100 360 88S520 68 600 78" stroke="#c9a24a" stroke-width="1.6" fill="none"/>
+<defs><radialGradient id="gmtr4200" cx="1" cy="0" r="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".75" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="mtr4200"><rect x="420" y="0" width="180" height="84" fill="url(#gmtr4200)"/></mask></defs>
+<rect x="420" y="0" width="180" height="84" fill="url(#dt)" mask="url(#mtr4200)"/>
+<text x="34" y="44" class="sans" font-size="13" font-weight="700" letter-spacing="3" fill="#f1d58a">WEB · E-COMMERCE</text>
+<g class="fl"><g transform="translate(500 8) scale(0.55)">
+<rect x="44" y="20" width="56" height="56" rx="4" transform="rotate(45 72 48)" fill="url(#nv)"/>
+<rect x="18" y="34" width="56" height="56" rx="4" transform="rotate(45 46 62)" fill="none" stroke="#1446a0" stroke-width="2.2"/>
+<rect x="70" y="56" width="30" height="30" rx="3" transform="rotate(45 85 71)" fill="none" stroke="#c9a24a" stroke-width="2"/>
+<rect x="10" y="10" width="12" height="12" rx="2" transform="rotate(45 16 16)" fill="#d7262e"/></g></g>
+<text x="34" y="132" class="serif" font-size="28" font-weight="700" fill="#0b2a6b">Vortexa Luxury</text>
+<g class="sans" font-size="16" fill="#4b5563"><text x="34" y="168">Luxury e-commerce storefront focused on a</text><text x="34" y="194">premium product experience, layout and</text><text x="34" y="220">responsive design.</text></g>
+<g class="sans" font-size="13" font-weight="700"><rect x="34" y="258" width="62" height="30" rx="15" fill="#fffaf0" stroke="#c9a24a" stroke-width="1.4"/><text x="65.0" y="278" text-anchor="middle" fill="#8f6a22">HTML</text><rect x="104" y="258" width="54" height="30" rx="15" fill="#fffaf0" stroke="#c9a24a" stroke-width="1.4"/><text x="131.0" y="278" text-anchor="middle" fill="#8f6a22">CSS</text><rect x="166" y="258" width="110" height="30" rx="15" fill="#fffaf0" stroke="#c9a24a" stroke-width="1.4"/><text x="221.0" y="278" text-anchor="middle" fill="#8f6a22">JavaScript</text></g>
+<text x="566" y="279" text-anchor="end" class="sans" font-size="14" font-weight="700" fill="#0b2a6b">View code →</text>
+</g><rect x="1" y="1" width="598" height="318" rx="24" fill="none" stroke="#d9e0ee" stroke-width="2"/>
 </svg>

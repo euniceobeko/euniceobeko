@@ -1,15 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="Curiosity starts the journey. Consistency builds the engineer.">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f6a22"/><stop offset=".4" stop-color="#f6e2a4"/><stop offset=".7" stop-color="#c9a24a"/><stop offset="1" stop-color="#e9c972"/></linearGradient>
-    <linearGradient id="r" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1446a0"/><stop offset="1" stop-color="#2a6fdb"/></linearGradient>
-    <style>.sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}
-    .rib{stroke-dasharray:120 1600;animation:m 5s linear infinite}@keyframes m{from{stroke-dashoffset:1720}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.rib{animation:none;opacity:0}}</style>
-  </defs>
-  <path d="M0 96C200 70 340 128 520 112S860 58 1040 86 1160 108 1200 100V170H0Z" fill="url(#r)" opacity=".6"/>
-  <path d="M0 116C210 92 350 150 540 132S880 80 1060 108 1170 128 1200 120V170H0Z" fill="#071c4d"/>
-  <path d="M0 102C200 76 340 134 520 118S860 64 1040 92 1160 114 1200 106" fill="none" stroke="url(#g)" stroke-width="3"/>
-  <path d="M0 110C200 84 340 142 520 126S860 72 1040 100 1160 122 1200 114" fill="none" stroke="#d7262e" stroke-width="1.4"/>
-  <path class="rib" d="M0 102C200 76 340 134 520 118S860 64 1040 92 1160 114 1200 106" fill="none" stroke="#fffbe8" stroke-width="3"/>
-  <text x="600" y="40" text-anchor="middle" class="serif" font-size="22" font-style="italic" fill="#c9a24a">Curiosity starts the journey. Consistency builds the engineer.</text>
-  <text x="600" y="152" text-anchor="middle" class="sans" font-size="12" font-weight="700" letter-spacing="4" fill="#f1d58a">BUILDING DELIBERATELY  ·  LEARNING CONTINUOUSLY</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Curiosity starts the journey. Consistency builds the engineer.">
+<defs><linearGradient id="nv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071c4d"/><stop offset="1" stop-color="#0b2a6b"/></linearGradient>
+<linearGradient id="ry" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1446a0"/><stop offset="1" stop-color="#2a6fdb"/></linearGradient>
+<linearGradient id="gd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f6a22"/><stop offset=".35" stop-color="#f6e2a4"/><stop offset=".6" stop-color="#c9a24a"/><stop offset="1" stop-color="#e9c972"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3f6fc"/></linearGradient>
+<pattern id="dt" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#1446a0"/></pattern><clipPath id="card"><rect width="1200" height="220" rx="24"/></clipPath>
+<style>.serif{font-family:Georgia,'Times New Roman',serif}.sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:Consolas,'SFMono-Regular',Menlo,'Courier New',monospace}.rib{stroke-dasharray:140 1800;animation:rib 12s linear infinite}@keyframes rib{from{stroke-dashoffset:1940}to{stroke-dashoffset:0}}.fl{animation:fl 10s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-8px)}}.tw{animation:tw 5s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
+
+<g clip-path="url(#card)"><rect width="1200" height="220" fill="url(#paper)"/><defs><radialGradient id="gmtr8600" cx="1" cy="0" r="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".75" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="mtr8600"><rect x="860" y="0" width="340" height="160" fill="url(#gmtr8600)"/></mask></defs>
+<rect x="860" y="0" width="340" height="160" fill="url(#dt)" mask="url(#mtr8600)"/>
+<g transform="scale(0.7429 0.3692)">
+<path d="M0 0H700V30C560 110 420 20 270 110S70 250 0 240Z" fill="url(#ry)" opacity=".85"/>
+<path d="M0 0H700V4C560 70 420 -8 260 76S60 206 0 192Z" fill="url(#nv)"/>
+<path d="M-10 214C70 224 150 178 262 110S560 10 710 30" stroke="#fff" stroke-width="3" fill="none"/>
+<path d="M-10 228C60 240 150 192 268 122S560 22 710 44" stroke="url(#gd)" stroke-width="6" fill="none"/>
+<path d="M-10 244C70 256 160 208 276 136S560 38 710 60" stroke="#d7262e" stroke-width="2.2" fill="none"/>
+<path class="rib" d="M-10 228C60 240 150 192 268 122S560 22 710 44" stroke="#fffbe8" stroke-width="6" fill="none"/>
+</g>
+<g transform="translate(1200 220) rotate(180)"><g transform="scale(0.7429 0.3692)">
+<path d="M0 0H700V30C560 110 420 20 270 110S70 250 0 240Z" fill="url(#ry)" opacity=".85"/>
+<path d="M0 0H700V4C560 70 420 -8 260 76S60 206 0 192Z" fill="url(#nv)"/>
+<path d="M-10 214C70 224 150 178 262 110S560 10 710 30" stroke="#fff" stroke-width="3" fill="none"/>
+<path d="M-10 228C60 240 150 192 268 122S560 22 710 44" stroke="url(#gd)" stroke-width="6" fill="none"/>
+<path d="M-10 244C70 256 160 208 276 136S560 38 710 60" stroke="#d7262e" stroke-width="2.2" fill="none"/>
+<path class="rib" d="M-10 228C60 240 150 192 268 122S560 22 710 44" stroke="#fffbe8" stroke-width="6" fill="none"/>
+</g></g>
+<g class="fl"><g transform="translate(1060 20) scale(0.6)">
+<rect x="44" y="20" width="56" height="56" rx="4" transform="rotate(45 72 48)" fill="url(#nv)"/>
+<rect x="18" y="34" width="56" height="56" rx="4" transform="rotate(45 46 62)" fill="none" stroke="#1446a0" stroke-width="2.2"/>
+<rect x="70" y="56" width="30" height="30" rx="3" transform="rotate(45 85 71)" fill="none" stroke="#c9a24a" stroke-width="2"/>
+<rect x="10" y="10" width="12" height="12" rx="2" transform="rotate(45 16 16)" fill="#d7262e"/></g></g>
+<text x="600" y="106" text-anchor="middle" class="serif" font-size="27" font-style="italic" fill="#0b2a6b">Curiosity starts the journey. Consistency builds the engineer.</text>
+<text x="600" y="142" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" letter-spacing="4.5" fill="#8f6a22">BUILDING DELIBERATELY  ·  LEARNING CONTINUOUSLY</text>
+</g><rect x="1" y="1" width="1198" height="218" rx="24" fill="none" stroke="#d9e0ee" stroke-width="2"/>
 </svg>
