@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Eunice Obeko — Software Engineer · Python · Cloud & DevOps" width="100%">
+<img src="assets/banner.svg?v=2" alt="Eunice Obeko — Software Engineer · Python · Cloud & DevOps" width="100%">
 
 <br><br>
 
@@ -16,7 +16,7 @@
 
 <br>
 
-<img src="assets/h-about.svg" width="100%" alt="01 — About Me">
+<img src="assets/h-about.svg?v=2" width="100%" alt="01 — About Me">
 
 <p align="center"><b>A software engineer who builds backends, ships them to the cloud,<br>and is growing that foundation into AI engineering.</b></p>
 
@@ -28,34 +28,34 @@
 
 <br>
 
-<img src="assets/h-toolbox.svg" width="100%" alt="02 — Toolbox">
+<img src="assets/h-toolbox.svg?v=2" width="100%" alt="02 — Toolbox">
 
-<img src="assets/toolbox.svg" width="100%" alt="Working with Python, Go, HTML & CSS, Django, Flask, REST APIs, testing, AWS, Linux, Bash, Git, prompting and AI-assisted development. Learning JavaScript, SQL, FastAPI, Docker, LLM APIs, RAG and agents.">
+<img src="assets/toolbox.svg?v=2" width="100%" alt="Working with Python, Go, HTML & CSS, Django, Flask, REST APIs, testing, AWS, Linux, Bash, Git, prompting and AI-assisted development. Learning JavaScript, SQL, FastAPI, Docker, LLM APIs, RAG and agents.">
 
 <br><br>
 
-<img src="assets/h-work.svg" width="100%" alt="03 — Featured Work">
+<img src="assets/h-work.svg?v=2" width="100%" alt="03 — Featured Work">
 
 <p align="center">
-<a href="https://euniceobeko.github.io/ubeji-deeperlife-retreat/"><img src="assets/card-retreat.svg" width="49%" alt="Event Invitation & Registration — live site"></a>
-<a href="https://github.com/euniceobeko/ascii-art-web"><img src="assets/card-ascii.svg" width="49%" alt="ASCII Art Web Server — Go"></a>
-<a href="https://github.com/euniceobeko/expense-tracker"><img src="assets/card-expense.svg" width="49%" alt="Expense Tracker — Python"></a>
-<a href="https://github.com/euniceobeko/vortexa-luxury"><img src="assets/card-vortexa.svg" width="49%" alt="Vortexa Luxury — e-commerce"></a>
+<a href="https://euniceobeko.github.io/ubeji-deeperlife-retreat/"><img src="assets/card-retreat.svg?v=2" width="49%" alt="Event Invitation & Registration — live site"></a>
+<a href="https://github.com/euniceobeko/ascii-art-web"><img src="assets/card-ascii.svg?v=2" width="49%" alt="ASCII Art Web Server — Go"></a>
+<a href="https://github.com/euniceobeko/expense-tracker"><img src="assets/card-expense.svg?v=2" width="49%" alt="Expense Tracker — Python"></a>
+<a href="https://github.com/euniceobeko/vortexa-luxury"><img src="assets/card-vortexa.svg?v=2" width="49%" alt="Vortexa Luxury — e-commerce"></a>
 </p>
 
 <p align="center"><sub>Also: Python Calculator · Digital Translator · <a href="https://github.com/euniceobeko?tab=repositories">see all repositories →</a></sub></p>
 
 <br>
 
-<img src="assets/h-road.svg" width="100%" alt="04 — Where I'm Headed">
+<img src="assets/h-road.svg?v=2" width="100%" alt="04 — Where I'm Headed">
 
-<img src="assets/roadmap.svg" width="100%" alt="Roadmap: Python, Go backends and Cloud & DevOps done; building APIs with FastAPI now; next LLM APIs, then RAG and AI apps; goal: AI Engineer">
+<img src="assets/roadmap.svg?v=2" width="100%" alt="Roadmap: Python, Go backends and Cloud & DevOps done; building APIs with FastAPI now; next LLM APIs, then RAG and AI apps; goal: AI Engineer">
 
 <p align="center"><sub>AI engineers build the software around AI models — APIs, data and cloud services. So I'm going <b>backend → APIs → LLMs</b>, in that order.</sub></p>
 
 <br>
 
-<img src="assets/h-stats.svg" width="100%" alt="05 — GitHub at a Glance">
+<img src="assets/h-stats.svg?v=2" width="100%" alt="05 — GitHub at a Glance">
 
 <p align="center">
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=euniceobeko&show_icons=true&border_radius=16&bg_color=ffffff&border_color=e3e8f2&title_color=0b2a6b&icon_color=c9a24a&text_color=4b5563&ring_color=d7262e" alt="GitHub stats">
@@ -70,7 +70,7 @@
 
 <br>
 
-<img src="assets/h-contact.svg" width="100%" alt="06 — Let's Connect">
+<img src="assets/h-contact.svg?v=2" width="100%" alt="06 — Let's Connect">
 
 <p align="center"><b>Open to:</b> software engineering internships · Python / backend roles · cloud & DevOps · collaborations · mentorship</p>
 
@@ -78,4 +78,4 @@
 <a href="mailto:euniceobeko@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-euniceobeko%40gmail.com-d7262e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Eunice"></a>
 </p>
 
-<img src="assets/footer.svg" width="100%" alt="Curiosity starts the journey. Consistency builds the engineer.">
+<img src="assets/footer.svg?v=2" width="100%" alt="Curiosity starts the journey. Consistency builds the engineer.">
